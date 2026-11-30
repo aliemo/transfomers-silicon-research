@@ -1,114 +1,39 @@
 {
-  "ran_at": "2026-11-23T16:52:49.218324+00:00",
+  "ran_at": "2026-11-30T17:50:14.728263+00:00",
   "dry_run": false,
-  "fetched": 416,
-  "related": 52,
-  "added_count": 7,
+  "fetched": 428,
+  "related": 54,
+  "added_count": 2,
   "added_ids": [
-    601,
-    602,
-    603,
-    604,
-    605,
-    606,
-    607
+    608,
+    609
   ],
   "lookback_days": 21,
   "added": [
     {
-      "id": 601,
-      "title": "Exploring the Potential of Ultra-Low-Bit Inference on LLM Accelerators",
-      "doi": "https://arxiv.org/abs/2611.27561",
-      "platform": "Design",
-      "silicon": "check",
-      "analysis": {
-        "related": true,
-        "confidence": 1.0,
-        "reason": "heuristic hw=['accelerator', 'accelerators', 'systolic'] model=['llm', 'large language model']",
-        "provider": "heuristic",
-        "source": "arxiv"
-      }
-    },
-    {
-      "id": 602,
-      "title": "Cruella: A Unified Microscaling and Floating-Point Dot-Product Unit for LLM Inference on FPGAs",
-      "doi": "https://arxiv.org/abs/2611.27323",
+      "id": 608,
+      "title": "EdgeALM: An Efficient and Unified Edge Accelerator for Large Audio Language Models via Full-Stack Hardware-Software Co-Design and Agent-Driven Recursive Optimization",
+      "doi": "https://arxiv.org/abs/2611.30216",
       "platform": "FPGA",
       "silicon": "check",
       "analysis": {
         "related": true,
-        "confidence": 1.0,
-        "reason": "heuristic hw=['accelerator', 'accelerators', 'fpga'] model=['llm', 'large language model']",
+        "confidence": 0.75,
+        "reason": "heuristic hw=['accelerator', 'accelerators', 'fpga'] model=['llm']",
         "provider": "heuristic",
         "source": "arxiv"
       }
     },
     {
-      "id": 603,
-      "title": "CarrierKV: An Edge LLM Accelerator with Positional Carrier Decomposition for Low-Bit KV Cache",
-      "doi": "https://arxiv.org/abs/2611.26857",
-      "platform": "Design",
-      "silicon": "check",
-      "analysis": {
-        "related": true,
-        "confidence": 0.95,
-        "reason": "heuristic hw=['accelerator'] model=['llm']",
-        "provider": "heuristic",
-        "source": "arxiv"
-      }
-    },
-    {
-      "id": 604,
-      "title": "Kameleo: In-Situ Activation-Precision Selection for Bit-Serial LLM Accelerators",
-      "doi": "https://arxiv.org/abs/2611.25971",
+      "id": 609,
+      "title": "A Differential Computing Accelerator for LLM Inference Leveraging Bit-Slice Transition Sparsity",
+      "doi": "https://arxiv.org/abs/2611.34630",
       "platform": "Design",
       "silicon": "check",
       "analysis": {
         "related": true,
         "confidence": 1.0,
         "reason": "heuristic hw=['accelerator', 'accelerators'] model=['llm', 'large language model']",
-        "provider": "heuristic",
-        "source": "arxiv"
-      }
-    },
-    {
-      "id": 605,
-      "title": "From FIPS to FPGA with LLM Agents: Measuring What Tests and Reviews Miss in Post-Quantum Cryptographic Hardware",
-      "doi": "https://arxiv.org/abs/2611.25339",
-      "platform": "FPGA",
-      "silicon": "check",
-      "analysis": {
-        "related": true,
-        "confidence": 1.0,
-        "reason": "heuristic hw=['accelerator', 'fpga'] model=['llm']",
-        "provider": "heuristic",
-        "source": "arxiv"
-      }
-    },
-    {
-      "id": 606,
-      "title": "HyCoInfer: Cloud-Edge Collaborative Inference for Large Language Models on Heterogeneous GPU-FPGA Architectures",
-      "doi": "https://arxiv.org/abs/2611.22086",
-      "platform": "FPGA",
-      "silicon": "check",
-      "analysis": {
-        "related": true,
-        "confidence": 1.0,
-        "reason": "heuristic hw=['accelerator', 'accelerators', 'fpga'] model=['llm', 'large language model']",
-        "provider": "heuristic",
-        "source": "arxiv"
-      }
-    },
-    {
-      "id": 607,
-      "title": "Chimera: A Configurable LLM Decode Accelerator Architecture with Compute-Memory-Floorplan Co-Design for HBM-Equipped Multi-Die FPGAs",
-      "doi": "https://arxiv.org/abs/2611.21677",
-      "platform": "FPGA",
-      "silicon": "check",
-      "analysis": {
-        "related": true,
-        "confidence": 1.0,
-        "reason": "heuristic hw=['accelerator', 'fpga'] model=['llm', 'mixture-of-experts']",
         "provider": "heuristic",
         "source": "arxiv"
       }

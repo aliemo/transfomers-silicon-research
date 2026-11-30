@@ -1,6 +1,6 @@
 {
-  "count_in": 416,
-  "count_related": 52,
+  "count_in": 428,
+  "count_related": 54,
   "items": [
     {
       "title": "Exploring the Potential of Ultra-Low-Bit Inference on LLM Accelerators",
@@ -1047,6 +1047,43 @@
       "review_notes": ""
     },
     {
+      "title": "EdgeALM: An Efficient and Unified Edge Accelerator for Large Audio Language Models via Full-Stack Hardware-Software Co-Design and Agent-Driven Recursive Optimization",
+      "year": 2026,
+      "type": "article",
+      "doi": "https://arxiv.org/abs/2611.30216",
+      "url": "https://arxiv.org/abs/2611.30216",
+      "pdf": "https://arxiv.org/pdf/2611.30216",
+      "ignore": "check",
+      "silicon": "check",
+      "platform": "FPGA",
+      "model": [
+        "LLM",
+        "DiT"
+      ],
+      "publisher": "Arxiv",
+      "pubname": "cs.AR",
+      "authors": [
+        "Chenglin Yang",
+        "Feifan Xu",
+        "Xingyuan Li",
+        "Xinpeng Xing",
+        "Dihu Chen"
+      ],
+      "_analysis": {
+        "related": true,
+        "confidence": 0.75,
+        "reason": "heuristic hw=['accelerator', 'accelerators', 'fpga'] model=['llm']",
+        "provider": "heuristic",
+        "source": "arxiv"
+      },
+      "category": "arxiv",
+      "review_pass": "pass1",
+      "review_pass1": "pending",
+      "review_pass2": "pending",
+      "review_pass3": "pending",
+      "review_notes": ""
+    },
+    {
       "title": "From FIPS to FPGA with LLM Agents: Measuring What Tests and Reviews Miss in Post-Quantum Cryptographic Hardware",
       "year": 2026,
       "type": "article",
@@ -1908,6 +1945,43 @@
         "related": true,
         "confidence": 0.8,
         "reason": "heuristic hw=['accelerator', 'fpga', 'hardware accelerator'] model=['transformer', 'transformers']",
+        "provider": "heuristic",
+        "source": "arxiv"
+      },
+      "category": "arxiv",
+      "review_pass": "pass1",
+      "review_pass1": "pending",
+      "review_pass2": "pending",
+      "review_pass3": "pending",
+      "review_notes": ""
+    },
+    {
+      "title": "A Differential Computing Accelerator for LLM Inference Leveraging Bit-Slice Transition Sparsity",
+      "year": 2026,
+      "type": "article",
+      "doi": "https://arxiv.org/abs/2611.34630",
+      "url": "https://arxiv.org/abs/2611.34630",
+      "pdf": "https://arxiv.org/pdf/2611.34630",
+      "ignore": "check",
+      "silicon": "check",
+      "platform": "Design",
+      "model": [
+        "LLM",
+        "DiT"
+      ],
+      "publisher": "Arxiv",
+      "pubname": "cs.AR",
+      "authors": [
+        "Yifan Wang",
+        "Zetao Guo",
+        "You Xiao",
+        "Wendi Sun",
+        "Song Chen"
+      ],
+      "_analysis": {
+        "related": true,
+        "confidence": 1.0,
+        "reason": "heuristic hw=['accelerator', 'accelerators'] model=['llm', 'large language model']",
         "provider": "heuristic",
         "source": "arxiv"
       },
