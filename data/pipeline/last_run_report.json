@@ -1,19 +1,65 @@
 {
-  "ran_at": "2026-11-30T17:50:14.728263+00:00",
+  "ran_at": "2026-12-07T17:55:11.898905+00:00",
   "dry_run": false,
-  "fetched": 428,
-  "related": 54,
-  "added_count": 2,
+  "fetched": 426,
+  "related": 59,
+  "added_count": 6,
   "added_ids": [
-    608,
-    609
+    610,
+    611,
+    612,
+    613,
+    614,
+    615
   ],
   "lookback_days": 21,
   "added": [
     {
-      "id": 608,
-      "title": "EdgeALM: An Efficient and Unified Edge Accelerator for Large Audio Language Models via Full-Stack Hardware-Software Co-Design and Agent-Driven Recursive Optimization",
-      "doi": "https://arxiv.org/abs/2611.30216",
+      "id": 610,
+      "title": "SoftmaxPIM: An HBM-Based PIM Architecture for Accelerating GeMV-Softmax Execution Pipeline",
+      "doi": "https://arxiv.org/abs/2612.04175",
+      "platform": "PIM",
+      "silicon": "check",
+      "analysis": {
+        "related": true,
+        "confidence": 0.7,
+        "reason": "heuristic hw=['accelerator', 'pim'] model=['llm']",
+        "provider": "heuristic",
+        "source": "arxiv"
+      }
+    },
+    {
+      "id": 611,
+      "title": "TriSpark: A Sparse Ternary Spiking Transformer with Event-Driven Acceleration on Edge FPGAs",
+      "doi": "https://arxiv.org/abs/2612.01314",
+      "platform": "FPGA",
+      "silicon": "check",
+      "analysis": {
+        "related": true,
+        "confidence": 1.0,
+        "reason": "heuristic hw=['fpga'] model=['transformer', 'transformers']",
+        "provider": "heuristic",
+        "source": "arxiv"
+      }
+    },
+    {
+      "id": 612,
+      "title": "Exploring Runtime-Configurable Piecewise Linear Function Interpolation for FPGA-Based LLM Hardware Acceleration",
+      "doi": "https://arxiv.org/abs/2611.40175",
+      "platform": "FPGA",
+      "silicon": "check",
+      "analysis": {
+        "related": true,
+        "confidence": 1.0,
+        "reason": "heuristic hw=['accelerator', 'fpga'] model=['transformer', 'llm']",
+        "provider": "heuristic",
+        "source": "arxiv"
+      }
+    },
+    {
+      "id": 613,
+      "title": "A Vector Metadata-Residency Subsystem for Grouped-Query Attention on FPGA Accelerators",
+      "doi": "https://arxiv.org/abs/2611.38777",
       "platform": "FPGA",
       "silicon": "check",
       "analysis": {
@@ -25,15 +71,29 @@
       }
     },
     {
-      "id": 609,
-      "title": "A Differential Computing Accelerator for LLM Inference Leveraging Bit-Slice Transition Sparsity",
-      "doi": "https://arxiv.org/abs/2611.34630",
-      "platform": "Design",
+      "id": 614,
+      "title": "EMLUT: A Programmable Nonlinear Function Accelerator for Edge AI",
+      "doi": "https://arxiv.org/abs/2612.04439",
+      "platform": "FPGA",
       "silicon": "check",
       "analysis": {
         "related": true,
-        "confidence": 1.0,
-        "reason": "heuristic hw=['accelerator', 'accelerators'] model=['llm', 'large language model']",
+        "confidence": 0.75,
+        "reason": "heuristic hw=['accelerator', 'fpga', 'risc-v'] model=['gpt']",
+        "provider": "heuristic",
+        "source": "arxiv"
+      }
+    },
+    {
+      "id": 615,
+      "title": "Tetris: Accelerating Composable Test-Time Scaling on GPU-PIM Systems via Adaptive Mapping, Control, and Memory Management",
+      "doi": "https://arxiv.org/abs/2611.38943",
+      "platform": "PIM",
+      "silicon": "check",
+      "analysis": {
+        "related": true,
+        "confidence": 0.7,
+        "reason": "heuristic hw=['pim'] model=['llm', 'large language model']",
         "provider": "heuristic",
         "source": "arxiv"
       }
