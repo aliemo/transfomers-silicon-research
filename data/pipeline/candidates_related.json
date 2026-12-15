@@ -1,7 +1,44 @@
 {
-  "count_in": 426,
-  "count_related": 59,
+  "count_in": 432,
+  "count_related": 67,
   "items": [
+    {
+      "title": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators",
+      "year": 2026,
+      "type": "article",
+      "doi": "https://arxiv.org/abs/2612.18973",
+      "url": "https://arxiv.org/abs/2612.18973",
+      "pdf": "https://arxiv.org/pdf/2612.18973",
+      "ignore": "check",
+      "silicon": "check",
+      "platform": "GPU",
+      "model": [
+        "LLM",
+        "ViT",
+        "Transformer"
+      ],
+      "publisher": "Arxiv",
+      "pubname": "cs.AR",
+      "authors": [
+        "Chang Meng",
+        "Xiangfei Hu",
+        "Yuyang Ye",
+        "Nirvana Meratnia"
+      ],
+      "_analysis": {
+        "related": true,
+        "confidence": 1.0,
+        "reason": "heuristic hw=['accelerator', 'accelerators', 'systolic'] model=['transformer', 'transformers', 'llm']",
+        "provider": "heuristic",
+        "source": "arxiv"
+      },
+      "category": "arxiv",
+      "review_pass": "pass1",
+      "review_pass1": "pending",
+      "review_pass2": "pending",
+      "review_pass3": "pending",
+      "review_notes": ""
+    },
     {
       "title": "SoftmaxPIM: An HBM-Based PIM Architecture for Accelerating GeMV-Softmax Execution Pipeline",
       "year": 2026,
@@ -1083,6 +1120,79 @@
       "review_notes": ""
     },
     {
+      "title": "Breaking the Wall: Unifying Heterogeneous Edge Accelerators into Pipeline Parallelism for Collaborative LLMs Fine-tuning",
+      "year": 2026,
+      "type": "article",
+      "doi": "https://arxiv.org/abs/2612.17900",
+      "url": "https://arxiv.org/abs/2612.17900",
+      "pdf": "https://arxiv.org/pdf/2612.17900",
+      "ignore": "check",
+      "silicon": "check",
+      "platform": "GPU",
+      "model": [
+        "LLM",
+        "DiT"
+      ],
+      "publisher": "Arxiv",
+      "pubname": "cs.DC",
+      "authors": [
+        "Yan Li",
+        "Xiao Zhang",
+        "Tianen Song",
+        "Mingyi Li",
+        "Mengbai Xiao",
+        "Xu Chen",
+        "Dongxiao Yu"
+      ],
+      "_analysis": {
+        "related": true,
+        "confidence": 1.0,
+        "reason": "heuristic hw=['accelerator', 'accelerators'] model=['llm', 'large language model']",
+        "provider": "heuristic",
+        "source": "arxiv"
+      },
+      "category": "arxiv",
+      "review_pass": "pass1",
+      "review_pass1": "pending",
+      "review_pass2": "pending",
+      "review_pass3": "pending",
+      "review_notes": ""
+    },
+    {
+      "title": "Hardblocks Without the Hard Work: A Retargetable Compilation Framework for DL-Optimized FPGAs",
+      "year": 2026,
+      "type": "article",
+      "doi": "https://arxiv.org/abs/2612.13880",
+      "url": "https://arxiv.org/abs/2612.13880",
+      "pdf": "https://arxiv.org/pdf/2612.13880",
+      "ignore": "check",
+      "silicon": "check",
+      "platform": "FPGA",
+      "model": [
+        "Transformer"
+      ],
+      "publisher": "Arxiv",
+      "pubname": "cs.AR",
+      "authors": [
+        "Ruthwik Reddy sunketa",
+        "Abhishek Kumar Jain",
+        "Aman Arora"
+      ],
+      "_analysis": {
+        "related": true,
+        "confidence": 0.65,
+        "reason": "heuristic hw=['fpga'] model=['transformer']",
+        "provider": "heuristic",
+        "source": "arxiv"
+      },
+      "category": "arxiv",
+      "review_pass": "pass1",
+      "review_pass1": "pending",
+      "review_pass2": "pending",
+      "review_pass3": "pending",
+      "review_notes": ""
+    },
+    {
       "title": "TriSpark: A Sparse Ternary Spiking Transformer with Event-Driven Acceleration on Edge FPGAs",
       "year": 2026,
       "type": "article",
@@ -2088,6 +2198,200 @@
         "related": true,
         "confidence": 0.8,
         "reason": "heuristic hw=['accelerator', 'fpga', 'hardware accelerator'] model=['transformer', 'transformers']",
+        "provider": "heuristic",
+        "source": "arxiv"
+      },
+      "category": "arxiv",
+      "review_pass": "pass1",
+      "review_pass1": "pending",
+      "review_pass2": "pending",
+      "review_pass3": "pending",
+      "review_notes": ""
+    },
+    {
+      "title": "Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses",
+      "year": 2026,
+      "type": "article",
+      "doi": "https://arxiv.org/abs/2612.18491",
+      "url": "https://arxiv.org/abs/2612.18491",
+      "pdf": "https://arxiv.org/pdf/2612.18491",
+      "ignore": "check",
+      "silicon": "check",
+      "platform": "__no_data__",
+      "model": [
+        "LLM"
+      ],
+      "publisher": "Arxiv",
+      "pubname": "cs.AR",
+      "authors": [
+        "Bowen Wang",
+        "Diyou Shen",
+        "Chi Zhang",
+        "Angelo Garofalo",
+        "Luca Benini"
+      ],
+      "_analysis": {
+        "related": true,
+        "confidence": 0.65,
+        "reason": "heuristic hw=['risc-v'] model=['llm']",
+        "provider": "heuristic",
+        "source": "arxiv"
+      },
+      "category": "arxiv",
+      "review_pass": "pass1",
+      "review_pass1": "pending",
+      "review_pass2": "pending",
+      "review_pass3": "pending",
+      "review_notes": ""
+    },
+    {
+      "title": "ASIQ: Adaptive-Scale Integer Quantization and FeFET-RRAM Computing-in-Memory Co-Design for Accurate Low-Bit Transformer Inference",
+      "year": 2026,
+      "type": "article",
+      "doi": "https://arxiv.org/abs/2612.16186",
+      "url": "https://arxiv.org/abs/2612.16186",
+      "pdf": "https://arxiv.org/pdf/2612.16186",
+      "ignore": "check",
+      "silicon": "check",
+      "platform": "PIM",
+      "model": [
+        "ViT",
+        "Transformer",
+        "DiT"
+      ],
+      "publisher": "Arxiv",
+      "pubname": "cs.AR",
+      "authors": [
+        "Wenshuai Yao",
+        "Wenyong Zhou",
+        "Zhiyuan Ning",
+        "Runteng Zhu",
+        "Yizhe Chen",
+        "Yuannuo Feng",
+        "Yuang Ma",
+        "Hanyong Shao",
+        "Ru Huang",
+        "Kechao Tang"
+      ],
+      "_analysis": {
+        "related": true,
+        "confidence": 1.0,
+        "reason": "heuristic hw=['cim', 'computing-in-memory'] model=['transformer']",
+        "provider": "heuristic",
+        "source": "arxiv"
+      },
+      "category": "arxiv",
+      "review_pass": "pass1",
+      "review_pass1": "pending",
+      "review_pass2": "pending",
+      "review_pass3": "pending",
+      "review_notes": ""
+    },
+    {
+      "title": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
+      "year": 2026,
+      "type": "article",
+      "doi": "https://arxiv.org/abs/2612.15798",
+      "url": "https://arxiv.org/abs/2612.15798",
+      "pdf": "https://arxiv.org/pdf/2612.15798",
+      "ignore": "check",
+      "silicon": "check",
+      "platform": "GPU",
+      "model": [
+        "LLM"
+      ],
+      "publisher": "Arxiv",
+      "pubname": "cs.DC",
+      "authors": [
+        "Haoran Wu",
+        "Can Xiao",
+        "Hanzhang Shen",
+        "Keran Zheng",
+        "Youhe Jiang",
+        "Zeyu Cao",
+        "Kevin Wong",
+        "Cheuk Hang Lau",
+        "Zhiwen Mo",
+        "Yu Gao",
+        "Songqi Wang",
+        "Jiayi Nie",
+        "Jianyi Cheng",
+        "Robert Mullins",
+        "Ilia Shumailov",
+        "Aaron Zhao"
+      ],
+      "_analysis": {
+        "related": true,
+        "confidence": 0.7,
+        "reason": "heuristic hw=['accelerator', 'accelerators'] model=['llm']",
+        "provider": "heuristic",
+        "source": "arxiv"
+      },
+      "category": "arxiv",
+      "review_pass": "pass1",
+      "review_pass1": "pending",
+      "review_pass2": "pending",
+      "review_pass3": "pending",
+      "review_notes": ""
+    },
+    {
+      "title": "A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs",
+      "year": 2026,
+      "type": "article",
+      "doi": "https://arxiv.org/abs/2612.12722",
+      "url": "https://arxiv.org/abs/2612.12722",
+      "pdf": "https://arxiv.org/pdf/2612.12722",
+      "ignore": "check",
+      "silicon": "check",
+      "platform": "Design",
+      "model": [
+        "LLM"
+      ],
+      "publisher": "Arxiv",
+      "pubname": "cs.AR",
+      "authors": [
+        "Guowei Zhu"
+      ],
+      "_analysis": {
+        "related": true,
+        "confidence": 1.0,
+        "reason": "heuristic hw=['accelerator', 'accelerators'] model=['llm']",
+        "provider": "heuristic",
+        "source": "arxiv"
+      },
+      "category": "arxiv",
+      "review_pass": "pass1",
+      "review_pass1": "pending",
+      "review_pass2": "pending",
+      "review_pass3": "pending",
+      "review_notes": ""
+    },
+    {
+      "title": "BitAcc: An End-to-End High-Performance Processing-Near-Memory BitNet Decoding Accelerator",
+      "year": 2026,
+      "type": "article",
+      "doi": "https://arxiv.org/abs/2612.09494",
+      "url": "https://arxiv.org/abs/2612.09494",
+      "pdf": "https://arxiv.org/pdf/2612.09494",
+      "ignore": "check",
+      "silicon": "check",
+      "platform": "PIM",
+      "model": [
+        "LLM"
+      ],
+      "publisher": "Arxiv",
+      "pubname": "cs.AR",
+      "authors": [
+        "Zhihao Zhou",
+        "Shengzhe Lyu",
+        "Haocong Luo",
+        "Zhiheng Yue",
+        "Onur Mutlu"
+      ],
+      "_analysis": {
+        "related": true,
+        "confidence": 0.75,
+        "reason": "heuristic hw=['accelerator', 'near-memory'] model=['llm', 'large language model']",
         "provider": "heuristic",
         "source": "arxiv"
       },
