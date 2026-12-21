@@ -1,40 +1,23 @@
 {
-  "ran_at": "2026-12-14T23:56:41.119622+00:00",
+  "ran_at": "2026-12-21T13:50:51.100422+00:00",
   "dry_run": false,
-  "fetched": 432,
-  "related": 67,
-  "added_count": 8,
+  "fetched": 445,
+  "related": 69,
+  "added_count": 5,
   "added_ids": [
-    616,
-    617,
-    618,
-    619,
-    620,
-    621,
-    622,
-    623
+    624,
+    625,
+    626,
+    627,
+    628
   ],
   "lookback_days": 21,
   "added": [
     {
-      "id": 616,
-      "title": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators",
-      "doi": "https://arxiv.org/abs/2612.18973",
-      "platform": "GPU",
-      "silicon": "check",
-      "analysis": {
-        "related": true,
-        "confidence": 1.0,
-        "reason": "heuristic hw=['accelerator', 'accelerators', 'systolic'] model=['transformer', 'transformers', 'llm']",
-        "provider": "heuristic",
-        "source": "arxiv"
-      }
-    },
-    {
-      "id": 617,
-      "title": "Breaking the Wall: Unifying Heterogeneous Edge Accelerators into Pipeline Parallelism for Collaborative LLMs Fine-tuning",
-      "doi": "https://arxiv.org/abs/2612.17900",
-      "platform": "GPU",
+      "id": 624,
+      "title": "MOCHA: Modeling and Optimization of Carbon for Hybrid-Bonded LLM Accelerators",
+      "doi": "https://arxiv.org/abs/2612.22383",
+      "platform": "Design",
       "silicon": "check",
       "analysis": {
         "related": true,
@@ -45,52 +28,24 @@
       }
     },
     {
-      "id": 618,
-      "title": "Hardblocks Without the Hard Work: A Retargetable Compilation Framework for DL-Optimized FPGAs",
-      "doi": "https://arxiv.org/abs/2612.13880",
-      "platform": "FPGA",
+      "id": 625,
+      "title": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
+      "doi": "https://arxiv.org/abs/2612.31117",
+      "platform": "Design",
       "silicon": "check",
       "analysis": {
         "related": true,
-        "confidence": 0.65,
-        "reason": "heuristic hw=['fpga'] model=['transformer']",
+        "confidence": 0.75,
+        "reason": "heuristic hw=['accelerator', 'accelerators', 'risc-v'] model=['mixture-of-experts']",
         "provider": "heuristic",
         "source": "arxiv"
       }
     },
     {
-      "id": 619,
-      "title": "Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses",
-      "doi": "https://arxiv.org/abs/2612.18491",
-      "platform": "__no_data__",
-      "silicon": "check",
-      "analysis": {
-        "related": true,
-        "confidence": 0.65,
-        "reason": "heuristic hw=['risc-v'] model=['llm']",
-        "provider": "heuristic",
-        "source": "arxiv"
-      }
-    },
-    {
-      "id": 620,
-      "title": "ASIQ: Adaptive-Scale Integer Quantization and FeFET-RRAM Computing-in-Memory Co-Design for Accurate Low-Bit Transformer Inference",
-      "doi": "https://arxiv.org/abs/2612.16186",
-      "platform": "PIM",
-      "silicon": "check",
-      "analysis": {
-        "related": true,
-        "confidence": 1.0,
-        "reason": "heuristic hw=['cim', 'computing-in-memory'] model=['transformer']",
-        "provider": "heuristic",
-        "source": "arxiv"
-      }
-    },
-    {
-      "id": 621,
-      "title": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
-      "doi": "https://arxiv.org/abs/2612.15798",
-      "platform": "GPU",
+      "id": 626,
+      "title": "AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators",
+      "doi": "https://arxiv.org/abs/2612.29913",
+      "platform": "Design",
       "silicon": "check",
       "analysis": {
         "related": true,
@@ -101,29 +56,29 @@
       }
     },
     {
-      "id": 622,
-      "title": "A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs",
-      "doi": "https://arxiv.org/abs/2612.12722",
-      "platform": "Design",
+      "id": 627,
+      "title": "CoQMoE-FS: Towards Full-Stack Acceleration of Mixture-of-Experts Vision Transformers on FPGA via Deep Algorithm-Hardware Co-Design",
+      "doi": "https://arxiv.org/abs/2612.19180",
+      "platform": "FPGA",
       "silicon": "check",
       "analysis": {
         "related": true,
         "confidence": 1.0,
-        "reason": "heuristic hw=['accelerator', 'accelerators'] model=['llm']",
+        "reason": "heuristic hw=['accelerator', 'accelerators', 'fpga'] model=['transformer', 'transformers', 'vision transformer']",
         "provider": "heuristic",
         "source": "arxiv"
       }
     },
     {
-      "id": 623,
-      "title": "BitAcc: An End-to-End High-Performance Processing-Near-Memory BitNet Decoding Accelerator",
-      "doi": "https://arxiv.org/abs/2612.09494",
+      "id": 628,
+      "title": "HD-ViT with ChainCIM: Co-Designing Neuro-Symbolic Vision Models and RRAM-eDRAM Compute-in-Memory",
+      "doi": "https://arxiv.org/abs/2612.27603",
       "platform": "PIM",
       "silicon": "check",
       "analysis": {
         "related": true,
-        "confidence": 0.75,
-        "reason": "heuristic hw=['accelerator', 'near-memory'] model=['llm', 'large language model']",
+        "confidence": 0.7,
+        "reason": "heuristic hw=['cim'] model=['transformer', 'vision transformer']",
         "provider": "heuristic",
         "source": "arxiv"
       }

@@ -1,7 +1,42 @@
 {
-  "count_in": 432,
-  "count_related": 67,
+  "count_in": 445,
+  "count_related": 69,
   "items": [
+    {
+      "title": "MOCHA: Modeling and Optimization of Carbon for Hybrid-Bonded LLM Accelerators",
+      "year": 2026,
+      "type": "article",
+      "doi": "https://arxiv.org/abs/2612.22383",
+      "url": "https://arxiv.org/abs/2612.22383",
+      "pdf": "https://arxiv.org/pdf/2612.22383",
+      "ignore": "check",
+      "silicon": "check",
+      "platform": "Design",
+      "model": [
+        "LLM"
+      ],
+      "publisher": "Arxiv",
+      "pubname": "cs.AR",
+      "authors": [
+        "Hongbang Wu",
+        "Yuan Xie",
+        "Chen Bai",
+        "Wei Zhang"
+      ],
+      "_analysis": {
+        "related": true,
+        "confidence": 1.0,
+        "reason": "heuristic hw=['accelerator', 'accelerators'] model=['llm', 'large language model']",
+        "provider": "heuristic",
+        "source": "arxiv"
+      },
+      "category": "arxiv",
+      "review_pass": "pass1",
+      "review_pass1": "pending",
+      "review_pass2": "pending",
+      "review_pass3": "pending",
+      "review_notes": ""
+    },
     {
       "title": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators",
       "year": 2026,
@@ -1120,34 +1155,109 @@
       "review_notes": ""
     },
     {
-      "title": "Breaking the Wall: Unifying Heterogeneous Edge Accelerators into Pipeline Parallelism for Collaborative LLMs Fine-tuning",
+      "title": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
       "year": 2026,
       "type": "article",
-      "doi": "https://arxiv.org/abs/2612.17900",
-      "url": "https://arxiv.org/abs/2612.17900",
-      "pdf": "https://arxiv.org/pdf/2612.17900",
+      "doi": "https://arxiv.org/abs/2612.31117",
+      "url": "https://arxiv.org/abs/2612.31117",
+      "pdf": "https://arxiv.org/pdf/2612.31117",
       "ignore": "check",
       "silicon": "check",
-      "platform": "GPU",
+      "platform": "Design",
       "model": [
-        "LLM",
-        "DiT"
+        "MoE"
       ],
       "publisher": "Arxiv",
-      "pubname": "cs.DC",
+      "pubname": "cs.AI",
       "authors": [
-        "Yan Li",
-        "Xiao Zhang",
-        "Tianen Song",
-        "Mingyi Li",
-        "Mengbai Xiao",
-        "Xu Chen",
-        "Dongxiao Yu"
+        "Muhammad Ahmad",
+        "Khurram Usman Mazher",
+        "Taimur Ahmad",
+        "Nouman Amir",
+        "Saad Bin Nasir"
+      ],
+      "_analysis": {
+        "related": true,
+        "confidence": 0.75,
+        "reason": "heuristic hw=['accelerator', 'accelerators', 'risc-v'] model=['mixture-of-experts']",
+        "provider": "heuristic",
+        "source": "arxiv"
+      },
+      "category": "arxiv",
+      "review_pass": "pass1",
+      "review_pass1": "pending",
+      "review_pass2": "pending",
+      "review_pass3": "pending",
+      "review_notes": ""
+    },
+    {
+      "title": "AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators",
+      "year": 2026,
+      "type": "article",
+      "doi": "https://arxiv.org/abs/2612.29913",
+      "url": "https://arxiv.org/abs/2612.29913",
+      "pdf": "https://arxiv.org/pdf/2612.29913",
+      "ignore": "check",
+      "silicon": "check",
+      "platform": "Design",
+      "model": [
+        "LLM"
+      ],
+      "publisher": "Arxiv",
+      "pubname": "cs.AR",
+      "authors": [
+        "Zhouhua Xie",
+        "Jeffrey Yu",
+        "Steve Dai",
+        "Ben Keller",
+        "Priyanka Raina"
+      ],
+      "_analysis": {
+        "related": true,
+        "confidence": 0.7,
+        "reason": "heuristic hw=['accelerator', 'accelerators'] model=['llm']",
+        "provider": "heuristic",
+        "source": "arxiv"
+      },
+      "category": "arxiv",
+      "review_pass": "pass1",
+      "review_pass1": "pending",
+      "review_pass2": "pending",
+      "review_pass3": "pending",
+      "review_notes": ""
+    },
+    {
+      "title": "CoQMoE-FS: Towards Full-Stack Acceleration of Mixture-of-Experts Vision Transformers on FPGA via Deep Algorithm-Hardware Co-Design",
+      "year": 2026,
+      "type": "article",
+      "doi": "https://arxiv.org/abs/2612.19180",
+      "url": "https://arxiv.org/abs/2612.19180",
+      "pdf": "https://arxiv.org/pdf/2612.19180",
+      "ignore": "check",
+      "silicon": "check",
+      "platform": "FPGA",
+      "model": [
+        "ViT",
+        "Transformer",
+        "MoE"
+      ],
+      "publisher": "Arxiv",
+      "pubname": "cs.AR",
+      "authors": [
+        "Jiale Dong",
+        "Wenqi Lou",
+        "Hao Wu",
+        "Zihao Wang",
+        "Zhendong Zheng",
+        "Teng Wang",
+        "Lei Gong",
+        "Chao Wang",
+        "Xuehai Zhou"
       ],
       "_analysis": {
         "related": true,
         "confidence": 1.0,
-        "reason": "heuristic hw=['accelerator', 'accelerators'] model=['llm', 'large language model']",
+        "reason": "heuristic hw=['accelerator', 'accelerators', 'fpga'] model=['transformer', 'transformers', 'vision transformer']",
         "provider": "heuristic",
         "source": "arxiv"
       },
@@ -2209,74 +2319,30 @@
       "review_notes": ""
     },
     {
-      "title": "Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses",
+      "title": "HD-ViT with ChainCIM: Co-Designing Neuro-Symbolic Vision Models and RRAM-eDRAM Compute-in-Memory",
       "year": 2026,
       "type": "article",
-      "doi": "https://arxiv.org/abs/2612.18491",
-      "url": "https://arxiv.org/abs/2612.18491",
-      "pdf": "https://arxiv.org/pdf/2612.18491",
-      "ignore": "check",
-      "silicon": "check",
-      "platform": "__no_data__",
-      "model": [
-        "LLM"
-      ],
-      "publisher": "Arxiv",
-      "pubname": "cs.AR",
-      "authors": [
-        "Bowen Wang",
-        "Diyou Shen",
-        "Chi Zhang",
-        "Angelo Garofalo",
-        "Luca Benini"
-      ],
-      "_analysis": {
-        "related": true,
-        "confidence": 0.65,
-        "reason": "heuristic hw=['risc-v'] model=['llm']",
-        "provider": "heuristic",
-        "source": "arxiv"
-      },
-      "category": "arxiv",
-      "review_pass": "pass1",
-      "review_pass1": "pending",
-      "review_pass2": "pending",
-      "review_pass3": "pending",
-      "review_notes": ""
-    },
-    {
-      "title": "ASIQ: Adaptive-Scale Integer Quantization and FeFET-RRAM Computing-in-Memory Co-Design for Accurate Low-Bit Transformer Inference",
-      "year": 2026,
-      "type": "article",
-      "doi": "https://arxiv.org/abs/2612.16186",
-      "url": "https://arxiv.org/abs/2612.16186",
-      "pdf": "https://arxiv.org/pdf/2612.16186",
+      "doi": "https://arxiv.org/abs/2612.27603",
+      "url": "https://arxiv.org/abs/2612.27603",
+      "pdf": "https://arxiv.org/pdf/2612.27603",
       "ignore": "check",
       "silicon": "check",
       "platform": "PIM",
       "model": [
         "ViT",
-        "Transformer",
-        "DiT"
+        "Transformer"
       ],
       "publisher": "Arxiv",
       "pubname": "cs.AR",
       "authors": [
-        "Wenshuai Yao",
-        "Wenyong Zhou",
-        "Zhiyuan Ning",
-        "Runteng Zhu",
-        "Yizhe Chen",
-        "Yuannuo Feng",
-        "Yuang Ma",
-        "Hanyong Shao",
-        "Ru Huang",
-        "Kechao Tang"
+        "Mufeng Chen",
+        "Luqi Zheng",
+        "Haitong Li"
       ],
       "_analysis": {
         "related": true,
-        "confidence": 1.0,
-        "reason": "heuristic hw=['cim', 'computing-in-memory'] model=['transformer']",
+        "confidence": 0.7,
+        "reason": "heuristic hw=['cim'] model=['transformer', 'vision transformer']",
         "provider": "heuristic",
         "source": "arxiv"
       },
