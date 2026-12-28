@@ -1,6 +1,6 @@
 {
-  "count_in": 445,
-  "count_related": 69,
+  "count_in": 440,
+  "count_related": 67,
   "items": [
     {
       "title": "MOCHA: Modeling and Optimization of Carbon for Hybrid-Bonded LLM Accelerators",
@@ -1155,78 +1155,6 @@
       "review_notes": ""
     },
     {
-      "title": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
-      "year": 2026,
-      "type": "article",
-      "doi": "https://arxiv.org/abs/2612.31117",
-      "url": "https://arxiv.org/abs/2612.31117",
-      "pdf": "https://arxiv.org/pdf/2612.31117",
-      "ignore": "check",
-      "silicon": "check",
-      "platform": "Design",
-      "model": [
-        "MoE"
-      ],
-      "publisher": "Arxiv",
-      "pubname": "cs.AI",
-      "authors": [
-        "Muhammad Ahmad",
-        "Khurram Usman Mazher",
-        "Taimur Ahmad",
-        "Nouman Amir",
-        "Saad Bin Nasir"
-      ],
-      "_analysis": {
-        "related": true,
-        "confidence": 0.75,
-        "reason": "heuristic hw=['accelerator', 'accelerators', 'risc-v'] model=['mixture-of-experts']",
-        "provider": "heuristic",
-        "source": "arxiv"
-      },
-      "category": "arxiv",
-      "review_pass": "pass1",
-      "review_pass1": "pending",
-      "review_pass2": "pending",
-      "review_pass3": "pending",
-      "review_notes": ""
-    },
-    {
-      "title": "AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators",
-      "year": 2026,
-      "type": "article",
-      "doi": "https://arxiv.org/abs/2612.29913",
-      "url": "https://arxiv.org/abs/2612.29913",
-      "pdf": "https://arxiv.org/pdf/2612.29913",
-      "ignore": "check",
-      "silicon": "check",
-      "platform": "Design",
-      "model": [
-        "LLM"
-      ],
-      "publisher": "Arxiv",
-      "pubname": "cs.AR",
-      "authors": [
-        "Zhouhua Xie",
-        "Jeffrey Yu",
-        "Steve Dai",
-        "Ben Keller",
-        "Priyanka Raina"
-      ],
-      "_analysis": {
-        "related": true,
-        "confidence": 0.7,
-        "reason": "heuristic hw=['accelerator', 'accelerators'] model=['llm']",
-        "provider": "heuristic",
-        "source": "arxiv"
-      },
-      "category": "arxiv",
-      "review_pass": "pass1",
-      "review_pass1": "pending",
-      "review_pass2": "pending",
-      "review_pass3": "pending",
-      "review_notes": ""
-    },
-    {
       "title": "CoQMoE-FS: Towards Full-Stack Acceleration of Mixture-of-Experts Vision Transformers on FPGA via Deep Algorithm-Hardware Co-Design",
       "year": 2026,
       "type": "article",
@@ -2319,30 +2247,27 @@
       "review_notes": ""
     },
     {
-      "title": "HD-ViT with ChainCIM: Co-Designing Neuro-Symbolic Vision Models and RRAM-eDRAM Compute-in-Memory",
+      "title": "LoopSlice-CIM: Cross-Loop Incremental Compute-in-Memory for Looped LLMs",
       "year": 2026,
       "type": "article",
-      "doi": "https://arxiv.org/abs/2612.27603",
-      "url": "https://arxiv.org/abs/2612.27603",
-      "pdf": "https://arxiv.org/pdf/2612.27603",
+      "doi": "https://arxiv.org/abs/2612.38614",
+      "url": "https://arxiv.org/abs/2612.38614",
+      "pdf": "https://arxiv.org/pdf/2612.38614",
       "ignore": "check",
       "silicon": "check",
       "platform": "PIM",
       "model": [
-        "ViT",
-        "Transformer"
+        "LLM"
       ],
       "publisher": "Arxiv",
       "pubname": "cs.AR",
       "authors": [
-        "Mufeng Chen",
-        "Luqi Zheng",
-        "Haitong Li"
+        "Junyi Chen"
       ],
       "_analysis": {
         "related": true,
-        "confidence": 0.7,
-        "reason": "heuristic hw=['cim'] model=['transformer', 'vision transformer']",
+        "confidence": 1.0,
+        "reason": "heuristic hw=['cim'] model=['llm', 'large language model']",
         "provider": "heuristic",
         "source": "arxiv"
       },
