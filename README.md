@@ -3940,6 +3940,12 @@ Papers below are generated from [`data/papers.yaml`](https://github.com/aliemo/t
 [![DOI-Link](https://img.shields.io/badge/DOI-https://arxiv.org/abs/2612.27603-sandybrown?style=flat-square)](https://arxiv.org/abs/2612.27603)
 [![PDF-Link](https://img.shields.io/badge/PDF-Download-darkgreen?logoColor=red&&style=flat-square&logo=adobe)](https://arxiv.org/pdf/2612.27603)
 
+**LoopSlice-CIM: Cross-Loop Incremental Compute-in-Memory for Looped LLMs**
+
+![](https://img.shields.io/badge/Arxiv-2026-skyblue?colorstyle=flat-square)
+[![DOI-Link](https://img.shields.io/badge/DOI-https://arxiv.org/abs/2612.38614-sandybrown?style=flat-square)](https://arxiv.org/abs/2612.38614)
+[![PDF-Link](https://img.shields.io/badge/PDF-Download-darkgreen?logoColor=red&&style=flat-square&logo=adobe)](https://arxiv.org/pdf/2612.38614)
+
 ---
 ## Analysis
 

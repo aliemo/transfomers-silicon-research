@@ -1,84 +1,24 @@
 {
-  "ran_at": "2026-12-21T13:50:51.100422+00:00",
+  "ran_at": "2026-12-28T15:08:41.937387+00:00",
   "dry_run": false,
-  "fetched": 445,
-  "related": 69,
-  "added_count": 5,
+  "fetched": 440,
+  "related": 67,
+  "added_count": 1,
   "added_ids": [
-    624,
-    625,
-    626,
-    627,
-    628
+    629
   ],
   "lookback_days": 21,
   "added": [
     {
-      "id": 624,
-      "title": "MOCHA: Modeling and Optimization of Carbon for Hybrid-Bonded LLM Accelerators",
-      "doi": "https://arxiv.org/abs/2612.22383",
-      "platform": "Design",
-      "silicon": "check",
-      "analysis": {
-        "related": true,
-        "confidence": 1.0,
-        "reason": "heuristic hw=['accelerator', 'accelerators'] model=['llm', 'large language model']",
-        "provider": "heuristic",
-        "source": "arxiv"
-      }
-    },
-    {
-      "id": 625,
-      "title": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
-      "doi": "https://arxiv.org/abs/2612.31117",
-      "platform": "Design",
-      "silicon": "check",
-      "analysis": {
-        "related": true,
-        "confidence": 0.75,
-        "reason": "heuristic hw=['accelerator', 'accelerators', 'risc-v'] model=['mixture-of-experts']",
-        "provider": "heuristic",
-        "source": "arxiv"
-      }
-    },
-    {
-      "id": 626,
-      "title": "AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators",
-      "doi": "https://arxiv.org/abs/2612.29913",
-      "platform": "Design",
-      "silicon": "check",
-      "analysis": {
-        "related": true,
-        "confidence": 0.7,
-        "reason": "heuristic hw=['accelerator', 'accelerators'] model=['llm']",
-        "provider": "heuristic",
-        "source": "arxiv"
-      }
-    },
-    {
-      "id": 627,
-      "title": "CoQMoE-FS: Towards Full-Stack Acceleration of Mixture-of-Experts Vision Transformers on FPGA via Deep Algorithm-Hardware Co-Design",
-      "doi": "https://arxiv.org/abs/2612.19180",
-      "platform": "FPGA",
-      "silicon": "check",
-      "analysis": {
-        "related": true,
-        "confidence": 1.0,
-        "reason": "heuristic hw=['accelerator', 'accelerators', 'fpga'] model=['transformer', 'transformers', 'vision transformer']",
-        "provider": "heuristic",
-        "source": "arxiv"
-      }
-    },
-    {
-      "id": 628,
-      "title": "HD-ViT with ChainCIM: Co-Designing Neuro-Symbolic Vision Models and RRAM-eDRAM Compute-in-Memory",
-      "doi": "https://arxiv.org/abs/2612.27603",
+      "id": 629,
+      "title": "LoopSlice-CIM: Cross-Loop Incremental Compute-in-Memory for Looped LLMs",
+      "doi": "https://arxiv.org/abs/2612.38614",
       "platform": "PIM",
       "silicon": "check",
       "analysis": {
         "related": true,
-        "confidence": 0.7,
-        "reason": "heuristic hw=['cim'] model=['transformer', 'vision transformer']",
+        "confidence": 1.0,
+        "reason": "heuristic hw=['cim'] model=['llm', 'large language model']",
         "provider": "heuristic",
         "source": "arxiv"
       }
